@@ -1,0 +1,72 @@
+<style>
+/* The browser changes the selectbox before Python receives the switch.
+   Hide all nonmatching sections immediately, even during a slow rerun. */
+.stApp:not(:has(.st-key-client input[value="Client A"])) [class*="st-key-private-matter-a-"],
+.stApp:not(:has(.st-key-client input[value="Client B"])) [class*="st-key-private-matter-b-"] {
+  display:none !important;
+}
+:root { --ink:#222720; --accent:#174e47; --rule:#d4d1c6; --muted:#595f56; }
+.stApp {background:#f8f6f0;color:var(--ink)}
+.stApp, .stApp :is(p,button,input,textarea,select,table,[data-baseweb="select"]) {
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+.stApp :is(h1,h2,h3,h4) {
+  font-family:Georgia, "Times New Roman",serif;
+  letter-spacing:-.025em; font-weight:normal; color:var(--ink);
+  padding:0 0 .12rem; line-height:1.17;
+}
+.stApp h1 {font-size:clamp(1.8rem,3vw,2.65rem)}
+.stApp h2 {font-size:1.65rem}
+.stApp h3 {font-size:1.35rem}
+.stApp [data-testid="stHeader"] {display:none}
+.stMainBlockContainer {max-width:1440px;padding:2.7rem 4.5% 4rem}
+.stApp [data-testid="stVerticalBlock"] {gap:.7rem}
+.stApp [data-testid*="Caption"], .stApp [data-testid*="Caption"] p,
+.stApp [data-testid="stMarkdownContainer"] small {color:var(--muted)!important;font-size:.9rem;opacity:1}
+.stApp [role="tablist"] {gap:1.5rem!important;margin-top:.45rem}
+.stApp [role="tab"] p {font-size:1rem!important}
+.stApp .extract {line-height:1.55}
+.stApp .extract summary {display:inline;cursor:pointer;list-style:none}
+.stApp .extract .more {color:var(--accent);text-decoration:underline;text-underline-offset:.18em}
+.stApp .extract[open] .more {display:none}
+.stApp .extract[open]::after {content:"  Click the opening lines to collapse.";font-size:.85rem;color:var(--muted)}
+@media(min-width:850px){
+ .stApp :is(.st-key-graph_evidence,.st-key-research_evidence,.st-key-page_preview){
+   position:sticky;top:1rem;max-height:calc(100vh - 2rem);overflow:auto;padding-right:.4rem
+ }
+}
+.stApp .eyebrow {font-size:.74rem;letter-spacing:.13em;font-weight:650;text-transform:uppercase;color:var(--accent);margin-bottom:.42rem}
+.stApp .folio {font-size:.84rem; color:var(--muted);line-height:1.5}
+.stApp [data-baseweb="tab-list"] {gap:1.6rem;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);height:auto}
+.stApp [data-baseweb="tab"] {height:3.2rem;padding:0 0.12rem}
+.stApp [data-baseweb="tab"] p {font-size:1rem}
+.stApp [aria-selected="true"] p {font-weight:650}
+.stApp [data-baseweb="tab-panel"] {padding-top:1.25rem}
+.stApp [data-testid="stExpander"] details {border:0;border-top:1px solid var(--rule);border-radius:0;background:transparent}
+.stApp [data-testid="stExpander"] summary {padding-left:0}
+.stApp [data-testid="stExpander"] summary p {font-weight:550}
+.stApp [data-testid="stExpanderDetails"] {padding:0 .15rem .7rem}
+.stApp [data-testid="stImage"] img {border:1px solid var(--rule)}
+.stApp [data-testid="stText"] {white-space:pre-wrap;overflow-wrap:anywhere;font:1rem/1.55 "Segoe UI",Arial,sans-serif}
+.stApp [data-testid="stButton"] button {box-shadow:none}
+.stApp button[kind="tertiary"] {color:var(--accent);text-align:left;justify-content:flex-start;padding:.12rem .15rem;min-height:1.8rem}
+.stApp button[kind="tertiary"] p {font-weight:550;text-decoration:underline;text-underline-offset:.2em;text-decoration-color:#8aa69e}
+.stApp button[kind="tertiary"]:hover {background:#e2ebe5}
+.stApp .evidence {border-left:3px solid var(--accent);padding:.16rem 0 .16rem 1rem;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere}
+.stApp .rule {border-top:1px solid var(--rule);height:1px}
+.stApp .issue {font-size:.85rem;font-weight:650;color:var(--accent)}
+.stApp .st-key-ledger [data-testid="stHorizontalBlock"] {padding:.5rem 0;border-bottom:1px solid var(--rule)}
+.stApp .st-key-ledger button[kind="tertiary"] p {font-size:.96rem}
+.stApp .st-key-ledger [data-testid="stHorizontalBlock"] [data-testid="stVerticalBlock"] {gap:0}
+.stApp .st-key-document_tools [data-testid="stHorizontalBlock"] {align-items:end}
+.stApp .st-key-notes {border-left:1px solid var(--rule);padding-left:1.5rem}
+.stApp .st-key-notes [data-testid="stVerticalBlock"] {gap:.42rem}
+.stApp [data-testid="stRadio"] [role="radiogroup"] {gap:.85rem}
+@media(max-width:700px){
+ .stMainBlockContainer {padding:3rem 1rem}
+ .stApp [data-baseweb="tab-list"] {gap:1rem}
+ .stApp .st-key-notes {border-left:0;padding-left:0}
+ .stApp .st-key-ledger [data-testid="stHorizontalBlock"] {flex-wrap:nowrap;gap:.35rem}
+ .stApp .st-key-ledger [data-testid="stColumn"] {min-width:0}
+}
+</style>

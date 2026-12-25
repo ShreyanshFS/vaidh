@@ -1,0 +1,381 @@
+{
+  "Q01": {
+    "question": "What limit does Section 74 place on compensation for a contractual penalty?",
+    "filters": {
+      "court": "Supreme Court of India",
+      "date_to": "2005-12-31",
+      "kind": null
+    },
+    "path": {
+      "source": {
+        "id": "sc-2438a5933b0f5db1",
+        "node": "Contract Act section 74",
+        "relation": "mentions",
+        "start": 48477,
+        "anchor": 48567,
+        "support": "l Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered because of the breach of contract. He submitted that this principle is laid down by the Privy Co"
+      },
+      "target": {
+        "id": "sc-26aa2adfaf277f30",
+        "node": "Contract Act section 74",
+        "relation": "mentions",
+        "start": 3009,
+        "anchor": 3099,
+        "support": "curity for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh Chand v. Balkishan Dass did not purport to overrule the previous \"trend of authorities\" to the effect that ea"
+      },
+      "retrieved": "suit that there was no evidence at all to prove that loss, if any, was suffered by the Government of India in consequence of the plaintiff's default, and on that account amounts deposited as security were not liable to be forfeited. In the view of the High Court, to forfeiture of a sum deposited by way of security for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh Chand v. Balkishan Dass did not purport to overrule the previous \"trend of authorities\" to the effect that earnest money deposited by way of security for the due performance of a contract does not constitute penalty contemplated under Section 74 of the Indian Contract Act, that even if it be held that the security deposited in the case was a stipulation by way of penalty, the Government was entitled to receive from the plaintiff reasonable compensation not exceeding that amount, whether or not actual damage or loss was proved to have been caused, and that even in the absence of evidence to prove the actual damage or loss caused to the Government \"there were circumstances in the cas",
+      "start": 2700
+    },
+    "off": {
+      "answer": [
+        [
+          "The measure of damages in the case of breach of a stipulation by way of penalty is by Section 74 reasonable compensation not exceeding the penalty stipulated for.",
+          0
+        ],
+        [
+          "Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by Section 74.",
+          1
+        ],
+        [
+          "The section does not confer a special benefit upon any party; it merely declares the law that notwithstanding any term in the contract predetermining damages or providing for forfeiture of any property by way of penalty, the court will award to the party aggrieved only reasonable compensation not exceeding the amount named or penalty stipulated.",
+          2
+        ],
+        [
+          "not exceeding the penalty stipulated for.\" The Court also observed: \"It was urged that the section deals in terms with the right to receive from the party who has broken the contract reasonable compensation and not the right to forfeit what has already been received by the party aggrieved.",
+          3
+        ]
+      ],
+      "hits": [
+        {
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 7200,
+          "end": 8400,
+          "text": "s Railway Company [1906] I.L.R. 19 Mad. 188. But this view is no longer good law in view of the judgment of this Court in Fat eh Chand's case. This Court observed at p. 526: Section 74 of the Indian Contract Act deals with the measure of damages in two classes of cases (i) where the contract names a sum to be paid in case of breach, and (ii) where the contract contains any other stipulation by way of penalty.... The measure of damages in the case of breach of a stipulation by way of penalty is by Section 74 reasonable compensation not exceeding the penalty stipulated for. The Court also observed: \"It was urged that the section deals in terms with the right to receive from the party who has broken the contract reasonable compensation and not the right to forfeit what has already been received by the party aggrieved. There is however no warrant for the assumption made by some of the High Courts in India, that Section 74 applies only to cases where the aggrieved party is seeking to receive some amount on breach of contract and not to cases whereupon breach of contract an amount received under the contract is sought to be forfeited. In our judgment the expression \"the contract contains"
+        },
+        {
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 8100,
+          "end": 9300,
+          "text": "ourts in India, that Section 74 applies only to cases where the aggrieved party is seeking to receive some amount on breach of contract and not to cases whereupon breach of contract an amount received under the contract is sought to be forfeited. In our judgment the expression \"the contract contains any other stipulation by way of penalty\" comprehensively applies to every covenant involving a penalty whether it is for payment on breach of contract of money or delivery of property in future, or for forfeiture of right to money or other property already delivered. Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by Section 74. In all cases, therefore, where there is a stipulation in the nature of penalty for forfeiture of an amount deposited pursuant to the terms of contract which expressly provides for forfeiture, the court has jurisdiction to award such sum only as it considers reasonable but not exceeding the amount specified in the contract as liable to forfeiture.\", and that, \"There is no ground for holding that the expression \"contract contains any other stipulation by way of penalty\" is limited to cases of stip"
+        },
+        {
+          "document_id": "sc-796c056cd27c4167",
+          "start": 28800,
+          "end": 30000,
+          "text": "e expression \"contract contains any\n\n(1) (1913) I.L.R. 38 Mad. 178. other stipulation by way of penalty\" is limited to cases of stipulation in the nature of an agreement to pay money or deliver property on breach and does not comprehend covenants under which amounts paid or property delivered under the contract which by the terms of the contract expressly or by clear implication are liable to be forfeited. Section 74 declares the law as to liability upon breach of contract where compensation is by agreement of the parties predetermined, or where there is a stipulation by way of penalty. But the application of the enactment is not restricted to cases where the aggrieved party claims relief' as a plaintiff. The section does not confer a special benefit upon any party; it merely declares the law that notwithstanding any term in the contract predetermining damages or providing for forfeiture of any property by way of penalty, the court will award to the party aggrieved only reasonable compensation not exceeding the amount named or penalty stipulated. The jurisdiction of the court, is not determined by the accidental circumstance of the party in default being a plaintiff or a defendant "
+        },
+        {
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 11700,
+          "end": 12900,
+          "text": " not exceeding the penalty stipulated for.\" The Court also observed: \"It was urged that the section deals in terms with the right to receive from the party who has broken the contract reasonable compensation and not the right to forfeit what has already been received by the party aggrieved. There is however no warrant for the assumption made by some of the High Courts in India, that s. 74 applies only to cases where the aggrieved party is seeking to receive some amount on breach of contract and not to cases whereupon breach of contract an amount received under the contract is sought to be forfeited. In our judgment the expression \"the contract contains any other stipulation by way of penalty\" comprehensively applies to every covenant involving a penalty whether it is for payment on breach of contract of money or delivery of property in future, or for forfeiture of right to money or other property already delivered. Duty not to enforce the penalty clause but\n\n(1) [1913] LL.R. 38 Mad. 178.\n\n(2) [1909] I.L.R. 36 Cal. 960.\n\n(3) [1906] I.L.R. 19 Mad. 188.\n\n(4) [1964] 1 S.C.R. 515. only to award reasonable compensation is statutorily imposed upon courts by s. 74. In all cases,. there for"
+        },
+        {
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 59400,
+          "end": 60600,
+          "text": "f made a claim to forfeit a sum of Rs.25000/- received by him from the defendant. The sum of Rs.25000/- consisted of two items - Rs.1000/- received as earnest money and Rs.24000/- agreed to be paid by the defendant as out of sale price against the delivery of possession of the property. With regard to earnest money, the Court held that the plaintiff was entitled to forfeit the same. With regard to claim of remaining sum of Rs.24000/-, the Court referred to Section 74 of Indian Contract Act and observed that Section 74 deals with the measure of damages in two classes of cases (i) where the contract names a sum to be paid in case of breach, and (ii) where the contract contains any other stipulation by way of penalty. The Court observed thus: - \"The measure of damages in the case of breach of a stipulation by way of penalty is by S. 74 reasonable compensation not exceeding the penalty stipulated for. In assessing damages the Court has, subject to the limit of the penalty stipulated, jurisdiction to award such compensation as it deems reasonable having regard to all the circumstances of the case. Jurisdiction of the Court to award compensation in case of breach of contract is unqualifi"
+        }
+      ]
+    },
+    "on": {
+      "answer": [
+        [
+          "Balkishan Dass did not purport to overrule the previous \"trend of authorities\" to the effect that earnest money deposited by way of security for the due performance of a contract does not constitute penalty contemplated under Section 74 of the Indian Contract Act, that even if it be held that the security deposited in the case was a stipulation by way of penalty, the Government was entitled to receive from the plaintiff reasonable compensation not exceeding that amount, whether or not actual damage or loss was proved to have been caused, and that even in the absence of evidence to prove the actual damage or loss caused to the Government \"there were circumstances in the cas",
+          0
+        ],
+        [
+          "The measure of damages in the case of breach of a stipulation by way of penalty is by Section 74 reasonable compensation not exceeding the penalty stipulated for.",
+          1
+        ],
+        [
+          "Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by Section 74.",
+          2
+        ],
+        [
+          "The section does not confer a special benefit upon any party; it merely declares the law that notwithstanding any term in the contract predetermining damages or providing for forfeiture of any property by way of penalty, the court will award to the party aggrieved only reasonable compensation not exceeding the amount named or penalty stipulated.",
+          3
+        ]
+      ],
+      "hits": [
+        {
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 2700,
+          "end": 3900,
+          "text": "suit that there was no evidence at all to prove that loss, if any, was suffered by the Government of India in consequence of the plaintiff's default, and on that account amounts deposited as security were not liable to be forfeited. In the view of the High Court, to forfeiture of a sum deposited by way of security for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh Chand v. Balkishan Dass did not purport to overrule the previous \"trend of authorities\" to the effect that earnest money deposited by way of security for the due performance of a contract does not constitute penalty contemplated under Section 74 of the Indian Contract Act, that even if it be held that the security deposited in the case was a stipulation by way of penalty, the Government was entitled to receive from the plaintiff reasonable compensation not exceeding that amount, whether or not actual damage or loss was proved to have been caused, and that even in the absence of evidence to prove the actual damage or loss caused to the Government \"there were circumstances in the cas"
+        },
+        {
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 7200,
+          "end": 8400,
+          "text": "s Railway Company [1906] I.L.R. 19 Mad. 188. But this view is no longer good law in view of the judgment of this Court in Fat eh Chand's case. This Court observed at p. 526: Section 74 of the Indian Contract Act deals with the measure of damages in two classes of cases (i) where the contract names a sum to be paid in case of breach, and (ii) where the contract contains any other stipulation by way of penalty.... The measure of damages in the case of breach of a stipulation by way of penalty is by Section 74 reasonable compensation not exceeding the penalty stipulated for. The Court also observed: \"It was urged that the section deals in terms with the right to receive from the party who has broken the contract reasonable compensation and not the right to forfeit what has already been received by the party aggrieved. There is however no warrant for the assumption made by some of the High Courts in India, that Section 74 applies only to cases where the aggrieved party is seeking to receive some amount on breach of contract and not to cases whereupon breach of contract an amount received under the contract is sought to be forfeited. In our judgment the expression \"the contract contains"
+        },
+        {
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 8100,
+          "end": 9300,
+          "text": "ourts in India, that Section 74 applies only to cases where the aggrieved party is seeking to receive some amount on breach of contract and not to cases whereupon breach of contract an amount received under the contract is sought to be forfeited. In our judgment the expression \"the contract contains any other stipulation by way of penalty\" comprehensively applies to every covenant involving a penalty whether it is for payment on breach of contract of money or delivery of property in future, or for forfeiture of right to money or other property already delivered. Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by Section 74. In all cases, therefore, where there is a stipulation in the nature of penalty for forfeiture of an amount deposited pursuant to the terms of contract which expressly provides for forfeiture, the court has jurisdiction to award such sum only as it considers reasonable but not exceeding the amount specified in the contract as liable to forfeiture.\", and that, \"There is no ground for holding that the expression \"contract contains any other stipulation by way of penalty\" is limited to cases of stip"
+        },
+        {
+          "document_id": "sc-796c056cd27c4167",
+          "start": 28800,
+          "end": 30000,
+          "text": "e expression \"contract contains any\n\n(1) (1913) I.L.R. 38 Mad. 178. other stipulation by way of penalty\" is limited to cases of stipulation in the nature of an agreement to pay money or deliver property on breach and does not comprehend covenants under which amounts paid or property delivered under the contract which by the terms of the contract expressly or by clear implication are liable to be forfeited. Section 74 declares the law as to liability upon breach of contract where compensation is by agreement of the parties predetermined, or where there is a stipulation by way of penalty. But the application of the enactment is not restricted to cases where the aggrieved party claims relief' as a plaintiff. The section does not confer a special benefit upon any party; it merely declares the law that notwithstanding any term in the contract predetermining damages or providing for forfeiture of any property by way of penalty, the court will award to the party aggrieved only reasonable compensation not exceeding the amount named or penalty stipulated. The jurisdiction of the court, is not determined by the accidental circumstance of the party in default being a plaintiff or a defendant "
+        },
+        {
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 11700,
+          "end": 12900,
+          "text": " not exceeding the penalty stipulated for.\" The Court also observed: \"It was urged that the section deals in terms with the right to receive from the party who has broken the contract reasonable compensation and not the right to forfeit what has already been received by the party aggrieved. There is however no warrant for the assumption made by some of the High Courts in India, that s. 74 applies only to cases where the aggrieved party is seeking to receive some amount on breach of contract and not to cases whereupon breach of contract an amount received under the contract is sought to be forfeited. In our judgment the expression \"the contract contains any other stipulation by way of penalty\" comprehensively applies to every covenant involving a penalty whether it is for payment on breach of contract of money or delivery of property in future, or for forfeiture of right to money or other property already delivered. Duty not to enforce the penalty clause but\n\n(1) [1913] LL.R. 38 Mad. 178.\n\n(2) [1909] I.L.R. 36 Cal. 960.\n\n(3) [1906] I.L.R. 19 Mad. 188.\n\n(4) [1964] 1 S.C.R. 515. only to award reasonable compensation is statutorily imposed upon courts by s. 74. In all cases,. there for"
+        }
+      ]
+    }
+  },
+  "Q02": {
+    "question": "When loss from a broken supply contract can be calculated, what evidence must the party claiming compensation provide?",
+    "filters": {
+      "court": "Supreme Court of India",
+      "date_to": "2005-12-31",
+      "kind": null
+    },
+    "path": {
+      "source": {
+        "id": "sc-2438a5933b0f5db1",
+        "node": "Contract Act section 74",
+        "relation": "mentions",
+        "start": 48477,
+        "anchor": 48567,
+        "support": "l Mr. Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered because of the breach of contract. He submitted that this principle is laid down by the Privy Co"
+      },
+      "target": {
+        "id": "sc-26aa2adfaf277f30",
+        "node": "Contract Act section 74",
+        "relation": "mentions",
+        "start": 3009,
+        "anchor": 3099,
+        "support": "curity for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh Chand v. Balkishan Dass did not purport to overrule the previous \"trend of authorities\" to the effect that ea"
+      },
+      "retrieved": "suit that there was no evidence at all to prove that loss, if any, was suffered by the Government of India in consequence of the plaintiff's default, and on that account amounts deposited as security were not liable to be forfeited. In the view of the High Court, to forfeiture of a sum deposited by way of security for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh Chand v. Balkishan Dass did not purport to overrule the previous \"trend of authorities\" to the effect that earnest money deposited by way of security for the due performance of a contract does not constitute penalty contemplated under Section 74 of the Indian Contract Act, that even if it be held that the security deposited in the case was a stipulation by way of penalty, the Government was entitled to receive from the plaintiff reasonable compensation not exceeding that amount, whether or not actual damage or loss was proved to have been caused, and that even in the absence of evidence to prove the actual damage or loss caused to the Government \"there were circumstances in the cas",
+      "start": 2700
+    },
+    "off": {
+      "answer": [
+        [
+          "But if the compensation named in the contract for such breach is genuine preestimate of loss which the parties knew when they made the contract to be likely to result from the breach of it, there is no question of proving such loss or such party is not required to lead evidence to prove actual loss suffered by him.",
+          0
+        ],
+        [
+          "Reliance in support of this contention was placed upon the expression (used in Section 74 of the Contract Act), \"the party complaining of the breach is entitled, whether or not actual damage or loss is proved to have been caused thereby, to receive from the party who has broken the contract reasonable compensation\".",
+          1
+        ],
+        [
+          "Where loss in terms of money can be determined, the party claiming compensation must prove the loss suffered by him.",
+          2
+        ],
+        [
+          "Under Section 73, when a contract has been broken, the party who suffers by such breach is entitled to receive compensation for any loss caused to him which the parties knew when they made the contract to be likely to result from the breach of it.",
+          3
+        ]
+      ],
+      "hits": [
+        {
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 81000,
+          "end": 82200,
+          "text": "to receive from the party who has broken the contract reasonable compensation not exceeding the amount so named. Section 74 emphasizes that in case of breach of contract, the party complaining of the breach is entitled to receive reasonable compensation whether or not actual loss is proved to have been caused by such breach. Therefore, the emphasis is on reasonable compensation. If the compensation named in the contract is by way of penalty, consideration would be different and the party is only entitled to reasonable compensation for the loss suffered. But if the compensation named in the contract for such breach is genuine preestimate of loss which the parties knew when they made the contract to be likely to result from the breach of it, there is no question of proving such loss or such party is not required to lead evidence to prove actual loss suffered by him. Burden is on the other party to lead evidence for proving that no loss is likely to occur by such breach. Take for illustration: if the parties have agreed to purchase cotton bales and the same were only to be kept as a stock-in-trade. Such bales are not delivered on the due date and thereafter the bales are delivered bey"
+        },
+        {
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 10800,
+          "end": 12000,
+          "text": "ainst forfeiture. Reliance in support of this contention was placed upon the expression (used in Section 74 of the Contract Act), \"the party complaining of the breach is entitled, whether or not actual damage or loss is proved to have been caused thereby, to receive from the party who has broken the contract reasonable compensation\". It is true that in every case of breach of contract the person aggrieved by the breach is not required to prove actual loss or damage suffered by him before he can claim a decree, and the Court is competent to award reasonable compensation in case of breach even if no actual damage is proved to have been suffered in consequence of the breach of contract. But the expression \"whether or not actual damage or loss is proved to have been caused thereby\" is intended to cover different classes of contracts which come before the Courts. In case of breach of some contracts it may be impossible for the Court to assess compensation arising from breach, while in other cases compensation can be calculated in accordance with established rules. Where the Court is unable to assess the compensation, the sum named by the parties if it be regarded as a genuine pre-estima"
+        },
+        {
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 15300,
+          "end": 16500,
+          "text": "im a decree, and the Court is competent to award reasonable compensation in\n\n(1) A.I.R. 1926 P.C. 1. (2) I.L.R. 33 All. 166.\n\n(3) I.L.R. 41 All. 324. (4) I.D. 19 All. 490. case of breach even if no actual damage is proved to have been suffered in consequence of the breach of contract. But the expression \"whether or not actual damage or loss is proved to have been caused thereby\" is intended to cover different classes of contracts which come before the Courts. In case of breach of some contracts it may be impossible for the Court to assess compensation arising from breach, while in other cases compensation can be calculated in accordance with established rules. Where the Court is unable to assess the compensation, the sum named by the parties if it be regarded as a genuine preestimate may be taken into consideration as the measure of reasonable compensation, but not if the sum named is in the nature of a penalty. Where loss in terms of money can be determined, the party claiming compensation must prove the loss suffered by him. In the present case, it was possible for the Government of India to lead evidence to prove the rates at which potatoes, poultry, eggs and fish were purchased"
+        },
+        {
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 80100,
+          "end": 81300,
+          "text": "ract Act and the ratio [laid down in] Fateh Chand's case (supra) wherein it is specifically held that jurisdiction of the Court to award compensation in case of breach of contract is unqualified except as to the maximum stipulated; and compensation has to be reasonable. Under Section 73, when a contract has been broken, the party who suffers by such breach is entitled to receive compensation for any loss caused to him which the parties knew when they made the contract to be likely to result from the breach of it. This Section is to be read with Section 74, which deals with penalty stipulated in the contract, inter alia [relevant for the present case] provides that when a contract has been broken, if a sum is named in the contract as the amount to be paid in case of such breach, the party complaining of breach is entitled, whether or not actual loss is proved to have been caused, thereby to receive from the party who has broken the contract reasonable compensation not exceeding the amount so named. Section 74 emphasizes that in case of breach of contract, the party complaining of the breach is entitled to receive reasonable compensation whether or not actual loss is proved to have b"
+        },
+        {
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 11700,
+          "end": 12900,
+          "text": "tracts it may be impossible for the Court to assess compensation arising from breach, while in other cases compensation can be calculated in accordance with established rules. Where the Court is unable to assess the compensation, the sum named by the parties if it be regarded as a genuine pre-estimate may be taken into consideration as the measure of reasonable compensation, but not if the sum named is in the nature of a penalty. Where loss in terms of money can be determined, the party claiming compensation must prove the loss suffered by him.\n\n8. In the present case, it was possible for the Government of India to lead evidence to prove the rates at which potatoes, poultry, eggs and fish were purchased by them when the plaintiff failed to deliver \"regularly and fully\" the quantities stipulated under the terms of the contracts and after the contracts were terminated. They could have proved the rates at which they had to be purchased and also the other incidental charges incurred by them in procuring the goods contracted for. But no such attempt was made.\n\n9. Counsel for the Union, however, contended that in the Trial Court the true position in law was not appreciated and the partie"
+        }
+      ]
+    },
+    "on": {
+      "answer": [
+        [
+          "Balkishan Dass did not purport to overrule the previous \"trend of authorities\" to the effect that earnest money deposited by way of security for the due performance of a contract does not constitute penalty contemplated under Section 74 of the Indian Contract Act, that even if it be held that the security deposited in the case was a stipulation by way of penalty, the Government was entitled to receive from the plaintiff reasonable compensation not exceeding that amount, whether or not actual damage or loss was proved to have been caused, and that even in the absence of evidence to prove the actual damage or loss caused to the Government \"there were circumstances in the cas",
+          0
+        ],
+        [
+          "But if the compensation named in the contract for such breach is genuine preestimate of loss which the parties knew when they made the contract to be likely to result from the breach of it, there is no question of proving such loss or such party is not required to lead evidence to prove actual loss suffered by him.",
+          1
+        ],
+        [
+          "Reliance in support of this contention was placed upon the expression (used in Section 74 of the Contract Act), \"the party complaining of the breach is entitled, whether or not actual damage or loss is proved to have been caused thereby, to receive from the party who has broken the contract reasonable compensation\".",
+          2
+        ],
+        [
+          "Where loss in terms of money can be determined, the party claiming compensation must prove the loss suffered by him.",
+          3
+        ]
+      ],
+      "hits": [
+        {
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 2700,
+          "end": 3900,
+          "text": "suit that there was no evidence at all to prove that loss, if any, was suffered by the Government of India in consequence of the plaintiff's default, and on that account amounts deposited as security were not liable to be forfeited. In the view of the High Court, to forfeiture of a sum deposited by way of security for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application. The Court observed that the decision of this Court in Fateh Chand v. Balkishan Dass did not purport to overrule the previous \"trend of authorities\" to the effect that earnest money deposited by way of security for the due performance of a contract does not constitute penalty contemplated under Section 74 of the Indian Contract Act, that even if it be held that the security deposited in the case was a stipulation by way of penalty, the Government was entitled to receive from the plaintiff reasonable compensation not exceeding that amount, whether or not actual damage or loss was proved to have been caused, and that even in the absence of evidence to prove the actual damage or loss caused to the Government \"there were circumstances in the cas"
+        },
+        {
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 81000,
+          "end": 82200,
+          "text": "to receive from the party who has broken the contract reasonable compensation not exceeding the amount so named. Section 74 emphasizes that in case of breach of contract, the party complaining of the breach is entitled to receive reasonable compensation whether or not actual loss is proved to have been caused by such breach. Therefore, the emphasis is on reasonable compensation. If the compensation named in the contract is by way of penalty, consideration would be different and the party is only entitled to reasonable compensation for the loss suffered. But if the compensation named in the contract for such breach is genuine preestimate of loss which the parties knew when they made the contract to be likely to result from the breach of it, there is no question of proving such loss or such party is not required to lead evidence to prove actual loss suffered by him. Burden is on the other party to lead evidence for proving that no loss is likely to occur by such breach. Take for illustration: if the parties have agreed to purchase cotton bales and the same were only to be kept as a stock-in-trade. Such bales are not delivered on the due date and thereafter the bales are delivered bey"
+        },
+        {
+          "document_id": "sc-26aa2adfaf277f30",
+          "start": 10800,
+          "end": 12000,
+          "text": "ainst forfeiture. Reliance in support of this contention was placed upon the expression (used in Section 74 of the Contract Act), \"the party complaining of the breach is entitled, whether or not actual damage or loss is proved to have been caused thereby, to receive from the party who has broken the contract reasonable compensation\". It is true that in every case of breach of contract the person aggrieved by the breach is not required to prove actual loss or damage suffered by him before he can claim a decree, and the Court is competent to award reasonable compensation in case of breach even if no actual damage is proved to have been suffered in consequence of the breach of contract. But the expression \"whether or not actual damage or loss is proved to have been caused thereby\" is intended to cover different classes of contracts which come before the Courts. In case of breach of some contracts it may be impossible for the Court to assess compensation arising from breach, while in other cases compensation can be calculated in accordance with established rules. Where the Court is unable to assess the compensation, the sum named by the parties if it be regarded as a genuine pre-estima"
+        },
+        {
+          "document_id": "sc-7e4e483983b04ca5",
+          "start": 15300,
+          "end": 16500,
+          "text": "im a decree, and the Court is competent to award reasonable compensation in\n\n(1) A.I.R. 1926 P.C. 1. (2) I.L.R. 33 All. 166.\n\n(3) I.L.R. 41 All. 324. (4) I.D. 19 All. 490. case of breach even if no actual damage is proved to have been suffered in consequence of the breach of contract. But the expression \"whether or not actual damage or loss is proved to have been caused thereby\" is intended to cover different classes of contracts which come before the Courts. In case of breach of some contracts it may be impossible for the Court to assess compensation arising from breach, while in other cases compensation can be calculated in accordance with established rules. Where the Court is unable to assess the compensation, the sum named by the parties if it be regarded as a genuine preestimate may be taken into consideration as the measure of reasonable compensation, but not if the sum named is in the nature of a penalty. Where loss in terms of money can be determined, the party claiming compensation must prove the loss suffered by him. In the present case, it was possible for the Government of India to lead evidence to prove the rates at which potatoes, poultry, eggs and fish were purchased"
+        },
+        {
+          "document_id": "sc-2438a5933b0f5db1",
+          "start": 80100,
+          "end": 81300,
+          "text": "ract Act and the ratio [laid down in] Fateh Chand's case (supra) wherein it is specifically held that jurisdiction of the Court to award compensation in case of breach of contract is unqualified except as to the maximum stipulated; and compensation has to be reasonable. Under Section 73, when a contract has been broken, the party who suffers by such breach is entitled to receive compensation for any loss caused to him which the parties knew when they made the contract to be likely to result from the breach of it. This Section is to be read with Section 74, which deals with penalty stipulated in the contract, inter alia [relevant for the present case] provides that when a contract has been broken, if a sum is named in the contract as the amount to be paid in case of such breach, the party complaining of breach is entitled, whether or not actual loss is proved to have been caused, thereby to receive from the party who has broken the contract reasonable compensation not exceeding the amount so named. Section 74 emphasizes that in case of breach of contract, the party complaining of the breach is entitled to receive reasonable compensation whether or not actual loss is proved to have b"
+        }
+      ]
+    }
+  },
+  "Q09": {
+    "question": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+    "filters": {
+      "court": null,
+      "date_to": null,
+      "kind": "statutory_extract"
+    },
+    "path": {
+      "reason": "No other permitted source with a shared section and at least two matching terms."
+    },
+    "off": {
+      "answer": [
+        [
+          "Compensation for breach of contract where penalty stipulated for.\u20141[When a contract has been broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the contract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, whether or not actual damage or loss is proved to have been caused thereby, to receive from the party who has broken the contract reasonable compensation not exceeding the amount so named or, as the case may be, the penalty stipulated for.",
+          0
+        ],
+        [
+          "CHAPTER VI OF THE CONSEQUENCES OF BREACH OF CONTRACT 73.Compensation for loss or damage caused by breach of contract.\u2014When a contract has been broken, the party who suffers by such breach is entitled to receive, from the party who has broken the contract, compensation for any loss or damage caused to him thereby, which naturally arose in the usual course of things from such breach, or which the parties knew, when they made the contract, to be likely to result from the breach of it.",
+          1
+        ],
+        [
+          "ulation by way of penalty.] Exception.\u2014When any person enters into any bail-bond, recognizance or other instrument of the same nature, or, under the provisions of any law, or under the orders of the 2[Central Government] or of any 3[State Government], gives any bond for the performance of any public duty or act in which the public are interested, he shall be liable, upon breach of the condition of any such instrument, to pay the whole sum mentioned therein.",
+          2
+        ],
+        [
+          "This stipulation is not by way of penalty, and the contract may be enforced according to its terms. (g) A borrows Rs. 100 from B and gives him a bond for Rs. 200 payable by five yearly instalments of Rs. 40, with a stipulation that, in default of payment of any instalment, the whole shall become due.",
+          3
+        ]
+      ],
+      "hits": [
+        {
+          "document_id": "statute-contract-extract",
+          "start": 11700,
+          "end": 12900,
+          "text": "with interest, and the \nexpense to which he is put by his detention in Calcutta, and the excess, if any, of the passage-money paid for the second ship over \nthat agreed upon for the first, but not the sum of money which B lost by arriving in Sydney too late. \n74. Compensation for breach of contract where penalty stipulated for.\u20141[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the \ncontract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, \nwhether or not actual damage or loss is proved to have been caused thereby, to receive from the party who \nhas broken the contract reasonable compensation not exceeding the amount so named or, as the case may \nbe, the penalty stipulated for. \nExplanation.\u2014A stipulation for increased interest from the date of default may be a stipulation by \nway of penalty.] \nException.\u2014When any person enters into any bail-bond, recognizance or other instrument of the \nsame nature, or, under the provisions of any law, or under the orders of the 2[Central Government] or of \nany 3[State Government], gives any bond for the performance of any pu"
+        },
+        {
+          "document_id": "statute-contract-extract",
+          "start": 1800,
+          "end": 3000,
+          "text": "e consignee pays the sum charged in order to obtain the goods. He is entitled to recover so much of the charge as was \nillegally excessive. \nCHAPTER VI \nOF THE CONSEQUENCES OF BREACH OF CONTRACT \n73.Compensation for loss or damage caused by breach of contract.\u2014When a contract has been \nbroken, the party who suffers by such breach is entitled to receive, from the party who has broken the \ncontract, compensation for any loss or damage caused to him thereby, which naturally arose in the usual \ncourse of things from such breach, or which the parties knew, when they made the contract, to be likely to \nresult from the breach of it. \nSuch compensation is not to be given for any remote and indirect loss or damage sustained by reason \nof the breach. \nCompensation for failure to discharge obligation resembling those created by contract.\u2014When \nan obligation resembling those created by contract has been incurred and has not been discharged, any \nperson injured by the failure to discharge it is entitled to receive the same compensation from the party in \ndefault, as if such person had contracted to discharge it and had broken his contract. \nExplanation.\u2014In estimating the loss or damage arising "
+        },
+        {
+          "document_id": "statute-contract-extract",
+          "start": 12600,
+          "end": 13800,
+          "text": "ulation by \nway of penalty.] \nException.\u2014When any person enters into any bail-bond, recognizance or other instrument of the \nsame nature, or, under the provisions of any law, or under the orders of the 2[Central Government] or of \nany 3[State Government], gives any bond for the performance of any public duty or act in which the \npublic are interested, he shall be liable, upon breach of the condition of any such instrument, to pay the \nwhole sum mentioned therein. \nExplanation.\u2014A person who enters into a contract with Government does not necessarily thereby \nundertake any public duty, or promise to do an act in which the public are interested. \nIllustrations \n(a)A contracts with B to pay B Rs. 1,000, if he fails to pay B Rs. 500 on a given day. A fails to pay B Rs. 500 on that day. B \nis entitled to recover from A such compensation, not exceeding Rs. 1,000, as the Court considers reasonable. \n(b)A contracts with B that, if Apractises as a surgeon within Calcutta, he will pay B Rs. 5,000. A practises as a surgeon in \nCalcutta. B is entitled to such compensation; not exceeding Rs. 5,000, as the Court considers reasonable. \n(c)A gives a recognizance binding him in a penalty of Rs. 500 "
+        },
+        {
+          "document_id": "statute-contract-extract",
+          "start": 14400,
+          "end": 15600,
+          "text": "This is a stipulation by way of \npenalty, and B is only entitled to recover from A such compensation as the Court considers reasonable. \n(e) A, who owes money to B a money-lender, undertakes to repay him by delivering to him 10 maunds of grain on a certain \ndate, and stipulates that, in the event of his not delivering the stipulated amount by the stipulated date, he shall be liable to deliver \n20 maunds. This is a stipulation by way of penalty, and B is only entitled to reasonable compensation in case of breach. \n(f) A undertakes to repay B a loan of Rs. 1,000 by five equal monthly instalments, with a stipulation that in default of \npayment of any instalment, the whole shall become due. This stipulation is not by way of penalty, and the contract may be \nenforced according to its terms. \n(g) A borrows Rs. 100 from B and gives him a bond for Rs. 200 payable by five yearly instalments of Rs. 40, with a \nstipulation that, in default of payment of any instalment, the whole shall become due. This is a stipulation by way of penalty.] \n75.Party rightfully rescinding contract, entitled to compensation.\u2014A person who rightfully \nrescinds a contract is entitled to compensation for any damage w"
+        },
+        {
+          "document_id": "statute-contract-extract",
+          "start": 2700,
+          "end": 3900,
+          "text": "been incurred and has not been discharged, any \nperson injured by the failure to discharge it is entitled to receive the same compensation from the party in \ndefault, as if such person had contracted to discharge it and had broken his contract. \nExplanation.\u2014In estimating the loss or damage arising from a breach of contract, the means which \nexisted of remedying the inconvenience caused by the non-performance of the contract must be taken into \naccount. \n \n \n                                                          \n1. As to suits by minors under s. 70 in Presidency Small Cause Courts, see the Presidency Small Cause Courts Act, 1882  \n(15 of 1882), s. 32. \n2. See ss. 151 and 152, infra. \nIndiaCode\n\n\n30 \n \nIllustrations \n(a)A contracts to sell and deliver 50 maunds of saltpetre to B, at a certain price to be paid on delivery. A breaks his promise. \nB is entitled to receive from A, by way of compensation, the sum, if any, by which the contract price falls short of the price for \nwhich B might have obtained 50 maunds of saltpetre of like quality at the time when the saltpetre ought to have been delivered. \n(b)A hires B\u2019s ship to go to Bombay, and there take on board, on the first of J"
+        }
+      ]
+    },
+    "on": {
+      "answer": [
+        [
+          "Compensation for breach of contract where penalty stipulated for.\u20141[When a contract has been broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the contract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, whether or not actual damage or loss is proved to have been caused thereby, to receive from the party who has broken the contract reasonable compensation not exceeding the amount so named or, as the case may be, the penalty stipulated for.",
+          0
+        ],
+        [
+          "CHAPTER VI OF THE CONSEQUENCES OF BREACH OF CONTRACT 73.Compensation for loss or damage caused by breach of contract.\u2014When a contract has been broken, the party who suffers by such breach is entitled to receive, from the party who has broken the contract, compensation for any loss or damage caused to him thereby, which naturally arose in the usual course of things from such breach, or which the parties knew, when they made the contract, to be likely to result from the breach of it.",
+          1
+        ],
+        [
+          "ulation by way of penalty.] Exception.\u2014When any person enters into any bail-bond, recognizance or other instrument of the same nature, or, under the provisions of any law, or under the orders of the 2[Central Government] or of any 3[State Government], gives any bond for the performance of any public duty or act in which the public are interested, he shall be liable, upon breach of the condition of any such instrument, to pay the whole sum mentioned therein.",
+          2
+        ],
+        [
+          "This stipulation is not by way of penalty, and the contract may be enforced according to its terms. (g) A borrows Rs. 100 from B and gives him a bond for Rs. 200 payable by five yearly instalments of Rs. 40, with a stipulation that, in default of payment of any instalment, the whole shall become due.",
+          3
+        ]
+      ],
+      "hits": [
+        {
+          "document_id": "statute-contract-extract",
+          "start": 11700,
+          "end": 12900,
+          "text": "with interest, and the \nexpense to which he is put by his detention in Calcutta, and the excess, if any, of the passage-money paid for the second ship over \nthat agreed upon for the first, but not the sum of money which B lost by arriving in Sydney too late. \n74. Compensation for breach of contract where penalty stipulated for.\u20141[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the \ncontract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, \nwhether or not actual damage or loss is proved to have been caused thereby, to receive from the party who \nhas broken the contract reasonable compensation not exceeding the amount so named or, as the case may \nbe, the penalty stipulated for. \nExplanation.\u2014A stipulation for increased interest from the date of default may be a stipulation by \nway of penalty.] \nException.\u2014When any person enters into any bail-bond, recognizance or other instrument of the \nsame nature, or, under the provisions of any law, or under the orders of the 2[Central Government] or of \nany 3[State Government], gives any bond for the performance of any pu"
+        },
+        {
+          "document_id": "statute-contract-extract",
+          "start": 1800,
+          "end": 3000,
+          "text": "e consignee pays the sum charged in order to obtain the goods. He is entitled to recover so much of the charge as was \nillegally excessive. \nCHAPTER VI \nOF THE CONSEQUENCES OF BREACH OF CONTRACT \n73.Compensation for loss or damage caused by breach of contract.\u2014When a contract has been \nbroken, the party who suffers by such breach is entitled to receive, from the party who has broken the \ncontract, compensation for any loss or damage caused to him thereby, which naturally arose in the usual \ncourse of things from such breach, or which the parties knew, when they made the contract, to be likely to \nresult from the breach of it. \nSuch compensation is not to be given for any remote and indirect loss or damage sustained by reason \nof the breach. \nCompensation for failure to discharge obligation resembling those created by contract.\u2014When \nan obligation resembling those created by contract has been incurred and has not been discharged, any \nperson injured by the failure to discharge it is entitled to receive the same compensation from the party in \ndefault, as if such person had contracted to discharge it and had broken his contract. \nExplanation.\u2014In estimating the loss or damage arising "
+        },
+        {
+          "document_id": "statute-contract-extract",
+          "start": 12600,
+          "end": 13800,
+          "text": "ulation by \nway of penalty.] \nException.\u2014When any person enters into any bail-bond, recognizance or other instrument of the \nsame nature, or, under the provisions of any law, or under the orders of the 2[Central Government] or of \nany 3[State Government], gives any bond for the performance of any public duty or act in which the \npublic are interested, he shall be liable, upon breach of the condition of any such instrument, to pay the \nwhole sum mentioned therein. \nExplanation.\u2014A person who enters into a contract with Government does not necessarily thereby \nundertake any public duty, or promise to do an act in which the public are interested. \nIllustrations \n(a)A contracts with B to pay B Rs. 1,000, if he fails to pay B Rs. 500 on a given day. A fails to pay B Rs. 500 on that day. B \nis entitled to recover from A such compensation, not exceeding Rs. 1,000, as the Court considers reasonable. \n(b)A contracts with B that, if Apractises as a surgeon within Calcutta, he will pay B Rs. 5,000. A practises as a surgeon in \nCalcutta. B is entitled to such compensation; not exceeding Rs. 5,000, as the Court considers reasonable. \n(c)A gives a recognizance binding him in a penalty of Rs. 500 "
+        },
+        {
+          "document_id": "statute-contract-extract",
+          "start": 14400,
+          "end": 15600,
+          "text": "This is a stipulation by way of \npenalty, and B is only entitled to recover from A such compensation as the Court considers reasonable. \n(e) A, who owes money to B a money-lender, undertakes to repay him by delivering to him 10 maunds of grain on a certain \ndate, and stipulates that, in the event of his not delivering the stipulated amount by the stipulated date, he shall be liable to deliver \n20 maunds. This is a stipulation by way of penalty, and B is only entitled to reasonable compensation in case of breach. \n(f) A undertakes to repay B a loan of Rs. 1,000 by five equal monthly instalments, with a stipulation that in default of \npayment of any instalment, the whole shall become due. This stipulation is not by way of penalty, and the contract may be \nenforced according to its terms. \n(g) A borrows Rs. 100 from B and gives him a bond for Rs. 200 payable by five yearly instalments of Rs. 40, with a \nstipulation that, in default of payment of any instalment, the whole shall become due. This is a stipulation by way of penalty.] \n75.Party rightfully rescinding contract, entitled to compensation.\u2014A person who rightfully \nrescinds a contract is entitled to compensation for any damage w"
+        },
+        {
+          "document_id": "statute-contract-extract",
+          "start": 2700,
+          "end": 3900,
+          "text": "been incurred and has not been discharged, any \nperson injured by the failure to discharge it is entitled to receive the same compensation from the party in \ndefault, as if such person had contracted to discharge it and had broken his contract. \nExplanation.\u2014In estimating the loss or damage arising from a breach of contract, the means which \nexisted of remedying the inconvenience caused by the non-performance of the contract must be taken into \naccount. \n \n \n                                                          \n1. As to suits by minors under s. 70 in Presidency Small Cause Courts, see the Presidency Small Cause Courts Act, 1882  \n(15 of 1882), s. 32. \n2. See ss. 151 and 152, infra. \nIndiaCode\n\n\n30 \n \nIllustrations \n(a)A contracts to sell and deliver 50 maunds of saltpetre to B, at a certain price to be paid on delivery. A breaks his promise. \nB is entitled to receive from A, by way of compensation, the sum, if any, by which the contract price falls short of the price for \nwhich B might have obtained 50 maunds of saltpetre of like quality at the time when the saltpetre ought to have been delivered. \n(b)A hires B\u2019s ship to go to Bombay, and there take on board, on the first of J"
+        }
+      ]
+    }
+  }
+}

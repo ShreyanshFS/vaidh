@@ -1,0 +1,17 @@
+data/
+tessdata/
+*.npy
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env*
+.streamlit/secrets.toml
+*.pem
+*.key
+*.zip
+Applied_AI_Assignment.pdf
+AGENTS.md
+PLAN.md
+proof*.png
+date.png
